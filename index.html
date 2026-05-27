@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthik T | Full Stack Developer & AI Enthusiast</title>
+    <meta name="description" content="Portfolio of Karthik T - Full Stack Developer and AI Enthusiast specializing in Java, React, SQL, and Machine Learning.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Interactive Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing Background blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Karthik<span class="logo-dot">.</span>T</span>
+                <span class="logo-sub">AI & FULL STACK</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-outline btn-sm contact-nav-btn">Hire Me</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="status-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Roles & Collaboration</span>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text text-glow">Karthik T</span>
+                    </h1>
+                    
+                    <h2 class="hero-subtitle">
+                        Full Stack Developer <span class="divider">|</span> AI Enthusiast
+                    </h2>
+
+                    <p class="hero-headline">
+                        Building Intelligent Applications with <span class="highlight-cyan">AI</span> and <span class="highlight-purple">Modern Web Technologies</span>
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Projects</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="assets/Karthik_T_Resume_new_2026.pdf" class="btn btn-secondary" download="Karthik_T_Resume.pdf">
+                            <span>Download Resume</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="image-frame-container" id="photo-frame">
+                        <div class="glow-ring"></div>
+                        <div class="glow-ring-outer"></div>
+                        <div class="image-frame">
+                            <img src="assets/karthik.jpg" alt="Karthik T - Full Stack Developer & AI Enthusiast" class="profile-img">
+                        </div>
+                        
+                        <!-- Floating Stat Widgets -->
+                        <div class="floating-widget widget-1 glass-card animate-float-slow">
+                            <div class="widget-icon-bg bg-cyan">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10v6M12 2v20M2 10l10-8 10 8-10 8-10-8z"/></svg>
+                            </div>
+                            <div class="widget-info">
+                                <span class="widget-label">Academic Profile</span>
+                                <span class="widget-value text-cyan">7.54 CGPA</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-widget widget-2 glass-card animate-float-medium">
+                            <div class="widget-icon-bg bg-purple">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                            </div>
+                            <div class="widget-info">
+                                <span class="widget-label">AI Integration</span>
+                                <span class="widget-value text-purple">10+ Tools</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-widget widget-3 glass-card animate-float-fast">
+                            <div class="widget-code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="file-name">ml_predict.py</span>
+                            </div>
+                            <div class="widget-code-body">
+                                <span class="code-line"><span class="c-keyword">import</span> tensorflow <span class="c-keyword">as</span> tf</span>
+                                <span class="code-line">model = tf.keras.load()</span>
+                                <span class="code-line">pred = model.predict(data)</span>
+                                <span class="code-line"><span class="c-comment"># Output: Heart Disease risk: 12%</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Stats Bar -->
+            <div class="container container-dashboard">
+                <div class="dashboard-stats-grid glass-card">
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="7.54" data-decimals="2">0.00</span>
+                        </div>
+                        <span class="stat-title">Bachelor of Eng. CGPA</span>
+                        <span class="stat-subtitle">Rajalakshmi Eng. College</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="2">0</span>
+                        </div>
+                        <span class="stat-title">Core Production Projects</span>
+                        <span class="stat-subtitle">Healthcare & Medical AI</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                        </div>
+                        <span class="stat-title">AI & ML Tools Mastered</span>
+                        <span class="stat-subtitle">LangChain, TensorFlow, LLMs</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-number-wrapper">
+                            <span class="stat-number" data-target="4">0</span>
+                        </div>
+                        <span class="stat-title">Core Core Competencies</span>
+                        <span class="stat-subtitle">Java, SQL, React, ML</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01. Discovery</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-left-card glass-card">
+                        <div class="about-card-glow"></div>
+                        <h3 class="about-intro-title">Engineering Smart Solutions</h3>
+                        <p class="about-description">
+                            Passionate Full Stack Developer with expertise in Java, React.js, SQL, Machine Learning, and Artificial Intelligence. Dedicated to building scalable applications and solving real-world problems through innovative technology solutions.
+                        </p>
+                        <p class="about-description">
+                            I thrive at the intersection of web development and intelligence. My background combines rigorous academic learning in Computer Science with practical, hands-on automation and prediction projects. I build user-friendly interfaces that conceal robust, AI-powered backends.
+                        </p>
+                        <div class="profile-meta-grid">
+                            <div class="meta-item">
+                                <span class="meta-label">Location</span>
+                                <span class="meta-value">Chennai, India</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Degree</span>
+                                <span class="meta-value">B.E. Computer Science</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Focus</span>
+                                <span class="meta-value">Web Dev + Applied ML</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-right-cards">
+                        <div class="sub-feature-card glass-card">
+                            <div class="icon-wrapper border-cyan">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                            </div>
+                            <div class="sub-card-content">
+                                <h4>AI Integrator</h4>
+                                <p>Integrating LLMs (Claude, Gemini, OpenAI) using LangChain and vector databases to create conversational tools.</p>
+                            </div>
+                        </div>
+
+                        <div class="sub-feature-card glass-card">
+                            <div class="icon-wrapper border-purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="sub-card-content">
+                                <h4>Full Stack Architect</h4>
+                                <p>Creating secure APIs with Node.js/Java, and responsive, interactive frontend architectures with React.js.</p>
+                            </div>
+                        </div>
+
+                        <div class="sub-feature-card glass-card">
+                            <div class="icon-wrapper border-blue">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
+                            </div>
+                            <div class="sub-card-content">
+                                <h4>Healthcare IoT Innovator</h4>
+                                <p>Bridging software and physical automation with microcontroller coding, sensor systems, and tactile TFT screens.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02. Stack</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-tab="all">All Skills</button>
+                    <button class="tab-btn" data-tab="programming">Programming</button>
+                    <button class="tab-btn" data-tab="frontend">Frontend</button>
+                    <button class="tab-btn" data-tab="backend">Backend</button>
+                    <button class="tab-btn" data-tab="ai-ml">AI & ML</button>
+                    <button class="tab-btn" data-tab="ai-tools">AI Tools</button>
+                </div>
+
+                <div class="skills-container">
+                    <div class="skills-grid" id="skills-grid">
+                        <!-- Programming -->
+                        <div class="skill-card glass-card" data-category="programming">
+                            <div class="skill-header">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 90%"></div></div>
+                            <span class="skill-meta">OOP, Data Structures, Multi-threading</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="programming">
+                            <div class="skill-header">
+                                <span class="skill-name">SQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 85%"></div></div>
+                            <span class="skill-meta">Relational DBs, Joins, Query Optimization</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="programming">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="style-color: var(--secondary-glow); width: 90%"></div></div>
+                            <span class="skill-meta">Data Processing, Automation, ML Pipelines</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="programming">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 88%"></div></div>
+                            <span class="skill-meta">ES6+, Asynchronous JS, Dynamic Canvas</span>
+                        </div>
+
+                        <!-- Frontend -->
+                        <div class="skill-card glass-card" data-category="frontend">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 95%"></div></div>
+                            <span class="skill-meta">Semantic Markup, Grid/Flexbox, Keyframes</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="frontend">
+                            <div class="skill-header">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="width: 88%"></div></div>
+                            <span class="skill-meta">Hooks, Context API, Dynamic UI Render</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="frontend">
+                            <div class="skill-header">
+                                <span class="skill-name">Tailwind CSS</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 90%"></div></div>
+                            <span class="skill-meta">Utility-First CSS, Responsive Breakpoints</span>
+                        </div>
+
+                        <!-- Backend -->
+                        <div class="skill-card glass-card" data-category="backend">
+                            <div class="skill-header">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 82%"></div></div>
+                            <span class="skill-meta">Backend Runtimes, NPM Ecosystem</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="backend">
+                            <div class="skill-header">
+                                <span class="skill-name">Express.js</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="width: 85%"></div></div>
+                            <span class="skill-meta">Middleware, MVC Architecture, Route Handling</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="backend">
+                            <div class="skill-header">
+                                <span class="skill-name">REST APIs</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 90%"></div></div>
+                            <span class="skill-meta">JSON Contracts, Status Codes, Auth integrations</span>
+                        </div>
+
+                        <!-- AI & ML -->
+                        <div class="skill-card glass-card" data-category="ai-ml">
+                            <div class="skill-header">
+                                <span class="skill-name">Machine Learning</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 88%"></div></div>
+                            <span class="skill-meta">Supervised/Unsupervised Learning, Regression, SVM</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-ml">
+                            <div class="skill-header">
+                                <span class="skill-name">Deep Learning</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="width: 80%"></div></div>
+                            <span class="skill-meta">Artificial Neural Networks, Weights & Biases</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-ml">
+                            <div class="skill-header">
+                                <span class="skill-name">TensorFlow / Keras</span>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 82%"></div></div>
+                            <span class="skill-meta">Sequential Models, Custom Optimizers, Training Logs</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-ml">
+                            <div class="skill-header">
+                                <span class="skill-name">Scikit-Learn</span>
+                                <span class="skill-percentage">86%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 86%"></div></div>
+                            <span class="skill-meta">Hyperparameter Tuning, Cross Validation, Metrics</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-ml">
+                            <div class="skill-header">
+                                <span class="skill-name">Predictive Analytics</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="width: 85%"></div></div>
+                            <span class="skill-meta">Feature Engineering, Correlation, Risk Assessment</span>
+                        </div>
+
+                        <!-- AI Tools -->
+                        <div class="skill-card glass-card" data-category="ai-tools">
+                            <div class="skill-header">
+                                <span class="skill-name">LLMs (ChatGPT, Gemini, Claude)</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 95%"></div></div>
+                            <span class="skill-meta">Prompt Engineering, Zero/Few-shot Learning, Context windows</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-tools">
+                            <div class="skill-header">
+                                <span class="skill-name">LangChain / Pinecone</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-cyan" style="width: 80%"></div></div>
+                            <span class="skill-meta">Vector Databases, Document Chunking, RAG Chains</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-tools">
+                            <div class="skill-header">
+                                <span class="skill-name">Cursor / Copilot / OpenRouter</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-purple" style="width: 92%"></div></div>
+                            <span class="skill-meta">Agentic Development, AI Pair Programming, API Routing</span>
+                        </div>
+                        <div class="skill-card glass-card" data-category="ai-tools">
+                            <div class="skill-header">
+                                <span class="skill-name">Hugging Face / Perplexity</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-blue" style="width: 85%"></div></div>
+                            <span class="skill-meta">Model Hubs, Semantic Search, Research Aggregation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03. Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: AMMS -->
+                    <div class="project-card glass-card" id="project-amms">
+                        <div class="project-glow"></div>
+                        <div class="project-visual-wrapper">
+                            <div class="project-hardware-simulation">
+                                <div class="sim-arduino">
+                                    <div class="sim-mcu">Arduino Mega 2560</div>
+                                    <div class="sim-screen-container">
+                                        <div class="sim-screen">
+                                            <div class="screen-title">AMMS V1.0</div>
+                                            <div class="screen-status">SYSTEM READY</div>
+                                            <div class="screen-menu">
+                                                <div class="screen-item selected">Dispense A</div>
+                                                <div class="screen-item">Dispense B</div>
+                                            </div>
+                                        </div>
+                                        <span class="sim-screen-label">TFT Touch Screen Integration</span>
+                                    </div>
+                                    <div class="sim-sensor-bay">
+                                        <div class="sensor-node active">
+                                            <span class="sensor-light"></span>
+                                            <span class="sensor-text">IR Sensor: OK</span>
+                                        </div>
+                                        <div class="sensor-node active">
+                                            <span class="sensor-light"></span>
+                                            <span class="sensor-text">Solenoid: OFF</span>
+                                        </div>
+                                    </div>
+                                    <div class="sim-power-indicator">
+                                        <span class="power-dot"></span>
+                                        <span class="power-text">Battery: 12.6V</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-type-tag">IoT & Automation</span>
+                            <h3 class="project-name">Automated Machine For Medicine Supply (AMMS)</h3>
+                            <p class="project-desc">
+                                A cyber-physical automation system designed for hospitals and home care, dispensing exact doses of prescription medicines securely and autonomously.
+                            </p>
+                            <ul class="project-details-list">
+                                <li><strong>Hardware Controller:</strong> Powered by Arduino Mega with battery-backed portable architecture.</li>
+                                <li><strong>Interactive UI:</strong> Integrated TFT touch screen for patient configuration and dispense feedback.</li>
+                                <li><strong>Reliability:</strong> IR-sensor feedback confirms actual pill drop before indexing, preventing jams.</li>
+                                <li><strong>Impact:</strong> Provides a robust healthcare automation solution reducing medication dispensing errors.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Arduino Mega</span>
+                                <span class="tag">TFT Touch Library</span>
+                                <span class="tag">C++ / Embedded</span>
+                                <span class="tag">Sensor Fusion</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#contact" class="btn-project-link">
+                                    <span>Request Details</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Heart Disease Prediction -->
+                    <div class="project-card glass-card" id="project-heart">
+                        <div class="project-glow"></div>
+                        <div class="project-visual-wrapper">
+                            <div class="project-chart-simulation">
+                                <div class="chart-container">
+                                    <div class="chart-header">
+                                        <span class="chart-title">Model Comparison (Recall)</span>
+                                        <div class="legend">
+                                            <span class="legend-dot ml"></span><span class="legend-text">ML</span>
+                                            <span class="legend-dot dl"></span><span class="legend-text">DL</span>
+                                        </div>
+                                    </div>
+                                    <div class="chart-bars">
+                                        <div class="chart-bar-row">
+                                            <span class="bar-label">LogReg</span>
+                                            <div class="bar-outer"><div class="bar-inner bg-cyan" style="width: 82%"></div></div>
+                                            <span class="bar-value">82.1%</span>
+                                        </div>
+                                        <div class="chart-bar-row">
+                                            <span class="bar-label">SVM</span>
+                                            <div class="bar-outer"><div class="bar-inner bg-cyan" style="width: 85%"></div></div>
+                                            <span class="bar-value">85.4%</span>
+                                        </div>
+                                        <div class="chart-bar-row">
+                                            <span class="bar-label">RF</span>
+                                            <div class="bar-outer"><div class="bar-inner bg-cyan" style="width: 89%"></div></div>
+                                            <span class="bar-value">89.0%</span>
+                                        </div>
+                                        <div class="chart-bar-row">
+                                            <span class="bar-label">MLP NN</span>
+                                            <div class="bar-outer"><div class="bar-inner bg-purple" style="width: 93.6%"></div></div>
+                                            <span class="bar-value font-glow">93.6%</span>
+                                        </div>
+                                    </div>
+                                    <div class="chart-footer">
+                                        <span>Confidence: 94.2% ROC-AUC</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <span class="project-type-tag">AI & Machine Learning</span>
+                            <h3 class="project-name">Heart Disease Prediction System</h3>
+                            <p class="project-desc">
+                                A clinical diagnostic assistant leveraging classical Machine Learning algorithms and Deep Neural Networks to predict coronary heart disease based on patient clinical parameters.
+                            </p>
+                            <ul class="project-details-list">
+                                <li><strong>Multi-Model Comparison:</strong> Evaluated Logistic Regression, SVM, and Random Forest models.</li>
+                                <li><strong>Deep Learning:</strong> Implemented Multi-Layer Perceptron (MLP) Neural Networks via TensorFlow and Keras.</li>
+                                <li><strong>Feature Importance:</strong> Ranked patient features (cholesterol, max heart rate, chest pain type) to optimize clinical interpretability.</li>
+                                <li><strong>Metrics:</strong> Achieved high validation recall (~93.6%) to minimize dangerous medical false negatives.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">TensorFlow</span>
+                                <span class="tag">Keras</span>
+                                <span class="tag">Scikit-Learn</span>
+                                <span class="tag">Neural Networks</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#contact" class="btn-project-link">
+                                    <span>View ML Repo</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Achievements Section -->
+        <section class="education-section section-padding" id="education">
+            <div class="container">
+                <div class="education-achieve-grid">
+                    <!-- Education Column -->
+                    <div class="education-column">
+                        <div class="section-header">
+                            <span class="section-tag">04. Foundation</span>
+                            <h2 class="section-title">Education</h2>
+                            <div class="section-line"></div>
+                        </div>
+                        
+                        <div class="timeline-container">
+                            <div class="timeline-item glass-card">
+                                <div class="timeline-dot"></div>
+                                <span class="timeline-date">2022 - 2026</span>
+                                <h3 class="timeline-degree">Bachelor of Engineering (B.E.)</h3>
+                                <h4 class="timeline-major text-cyan">Computer Science and Engineering</h4>
+                                <h5 class="timeline-school">Rajalakshmi Engineering College</h5>
+                                <div class="timeline-meta">
+                                    <div class="meta-pill">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10v6M12 2v20M2 10l10-8 10 8-10 8-10-8z"/></svg>
+                                        <span>CGPA: 7.54 / 10</span>
+                                    </div>
+                                </div>
+                                <p class="timeline-desc">
+                                    Undertook comprehensive studies in Core Algorithms, Object-Oriented Programming (Java), Database Management Systems (SQL), Operating Systems, Software Engineering, and Practical Machine Learning applications.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements Column -->
+                    <div class="achievements-column">
+                        <div class="section-header">
+                            <span class="section-tag">05. Milestones</span>
+                            <h2 class="section-title">Achievements</h2>
+                            <div class="section-line"></div>
+                        </div>
+
+                        <div class="achievements-grid">
+                            <div class="achievement-card glass-card">
+                                <div class="achievement-icon border-purple">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                </div>
+                                <h4>AI & ML Project Development</h4>
+                                <p>Engineered classification networks and predictive models for medical diagnostics, assessing risks with validation benchmarks.</p>
+                            </div>
+
+                            <div class="achievement-card glass-card">
+                                <div class="achievement-icon border-cyan">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                                </div>
+                                <h4>Full Stack Web Development</h4>
+                                <p>Created modern, high-performance web backends using Express.js and Java architectures connected to SQL systems.</p>
+                            </div>
+
+                            <div class="achievement-card glass-card">
+                                <div class="achievement-icon border-blue">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                </div>
+                                <h4>Healthcare Tech Innovation</h4>
+                                <p>Developed AMMS, resolving real physical medicine dispensing delays through Arduino, firmware, and TFT integration.</p>
+                            </div>
+
+                            <div class="achievement-card glass-card">
+                                <div class="achievement-icon border-purple">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 2.15l-6.91 6.91a2.12 2.12 0 0 0-3-3l6.91-6.91a6 6 0 0 1 2.15-7.94l-3.76 3.76z"/></svg>
+                                </div>
+                                <h4>Software Engineering Solutions</h4>
+                                <p>Proficient in OOP concepts, modular code design, structured testing, database tuning, and API standard practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">06. Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-card glass-card">
+                        <div class="contact-glow"></div>
+                        <h3 class="contact-info-title">Let's talk about your project</h3>
+                        <p class="contact-info-desc">
+                            Whether you are a recruiter looking for a passionate developer, an engineer searching for collaboration, or simply want to chat about AI/ML models - feel free to reach out.
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="contact-method-item">
+                                <div class="contact-icon-box border-blue">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div class="contact-method-info">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:karthikt.dev@gmail.com" class="contact-value link-hover">karthikt.dev@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Phone -->
+                            <div class="contact-method-item">
+                                <div class="contact-icon-box border-cyan">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#06B6D4" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="contact-method-info">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+919876543210" class="contact-value link-hover">+91 98765 43210</a>
+                                </div>
+                            </div>
+
+                            <!-- LinkedIn -->
+                            <div class="contact-method-item">
+                                <div class="contact-icon-box border-purple">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                                </div>
+                                <div class="contact-method-info">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://linkedin.com/in/karthik-t" target="_blank" rel="noopener noreferrer" class="contact-value link-hover">linkedin.com/in/karthik-t</a>
+                                </div>
+                            </div>
+
+                            <!-- GitHub -->
+                            <div class="contact-method-item">
+                                <div class="contact-icon-box border-blue">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                                </div>
+                                <div class="contact-method-info">
+                                    <span class="contact-label">GitHub</span>
+                                    <a href="https://github.com/karthik-t" target="_blank" rel="noopener noreferrer" class="contact-value link-hover">github.com/karthik-t</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                                        <span class="input-glow"></span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                        <span class="input-glow"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <div class="input-wrapper">
+                                    <input type="text" id="subject" name="subject" required placeholder="Recruitment / Collaboration Proposal">
+                                    <span class="input-glow"></span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <div class="input-wrapper">
+                                    <textarea id="message" name="message" rows="5" required placeholder="Hey Karthik, I saw your medical AI prediction system..."></textarea>
+                                    <span class="input-glow"></span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="form-submit-btn">
+                                <span>Send Message</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                            </button>
+                            <div id="form-feedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Karthik T. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with HTML5, CSS3, & JS</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
